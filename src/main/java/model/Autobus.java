@@ -64,7 +64,7 @@ public class Autobus extends Vehiculo{
      * Calcula el costo de mantenimiento del autobús.
      * Costo base: $200,000 + $5,000 por asiento.
      * 
-     * @reurn Costo del mantenimiento
+     * @return Costo del mantenimiento
      */
     @Override
     public double calcularCostoMantenimiento(){
